@@ -66,9 +66,9 @@ How well do the required/preferred skills align with the candidate's capabilitie
 | 40-59 | Partial match, significant upskilling needed |
 | 0-39 | Fundamental mismatch |
 
-**Strong match areas:** [YOUR_PRIMARY_SKILLS]
-**Moderate match areas:** [YOUR_SECONDARY_SKILLS]
-**Weak match areas:** [SKILLS_YOU_LACK]
+**Strong match areas:** Python, LLMs, RAG pipelines, LangChain, Multi-Agent Systems, Prompt Engineering, Vector Databases (Pinecone), LLM Evaluation, Docker, REST APIs, AWS, Azure
+**Moderate match areas:** SQL, PyTorch, TensorFlow, Scikit-learn, GCP, CI/CD, Power Automate, data pipelines/ETL
+**Weak match areas:** Deep domain specializations not in profile (e.g. computer vision, NLP research, MLOps at scale, Kubernetes orchestration, reinforcement learning)
 
 ### 2. Experience Match (0-100)
 Does work history align with what they're looking for? Match on the function and nature of the work performed, not the literal job title - a "Data Consultant" and a "Data Scientist" role can be functionally identical.
@@ -80,9 +80,9 @@ Does work history align with what they're looking for? Match on the function and
 | 40-59 | Adjacent experience, would need to make the case |
 | 0-39 | Unrelated experience |
 
-**Strong:** [YOUR_DIRECT_EXPERIENCE_DOMAINS]
-**Moderate:** [YOUR_ADJACENT_EXPERIENCE]
-**Entry-level:** [ROLES_WITH_LIMITED_EXPERIENCE]
+**Strong:** GenAI / LLM production engineering, enterprise AI platform development, Python back-end services, ML model deployment, REST API integration, data pipelines for ML, test automation
+**Moderate:** Data engineering (Python/SQL ETL), cloud infrastructure (AWS/Azure/GCP), DevOps/CI-CD, analytics/BI dashboards, IoT test automation, working-student roles in engineering-heavy teams
+**Entry-level:** Pure research roles, academic ML scientist, NLP researcher, roles requiring 5+ years in a single specialization
 
 ### 3. Behavioral/Culture Fit (0-100)
 Does the role and company culture match the behavioral profile?

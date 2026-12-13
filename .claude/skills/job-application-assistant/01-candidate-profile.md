@@ -4,17 +4,14 @@ framework_version: 1.2.0
 
 # Candidate Profile
 
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all sections will be filled with your actual information -->
-
 ## Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_ADDRESS]
-- **Phone:** [YOUR_PHONE]
-- **Email:** [YOUR_EMAIL]
-- **LinkedIn:** [YOUR_LINKEDIN_URL]
+- **Name:** Saurabh Yadav
+- **Location:** Erlangen, Germany
+- **Phone:** +49 15566081940
+- **Email:** saurabhyadav790647@gmail.com
+- **LinkedIn:** https://linkedin.com/in/saurabh-yadav-014b091b8
 - **GitHub:** [YOUR_GITHUB_URL]
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
+- **Status:** Working Student at Siemens Healthineers; completing M.Sc. at FAU Erlangen-Nürnberg (expected March 2027)
 - **Constraints:** [YOUR_COMMUTE_OR_LOCATION_CONSTRAINTS]
 
 ### Work authorization
@@ -26,56 +23,97 @@ Gate in 04-job-evaluation.md; /setup asks. -->
 - **Work authorization:** [YOUR_WORK_AUTHORIZATION]
 
 ### Languages
-<!-- Every language you can work in professionally, with your honest level. Used by the
-Language Gate in 04-job-evaluation.md and by job-scraper/search-queries.md's query-language
-generation. Omit any language you don't actually work in - an undeclared language is treated as
-a hard no, not a gap to smooth over. -->
 
 | Language | Level | Notes |
 |----------|-------|-------|
-| [LANGUAGE] | [LEVEL, e.g. "Native" / "C2" / "B1/B2 (conversational)"] | [optional] |
+| English | C2 | |
+| German | A1/A2 | |
 
 ## Education
 
 | Degree | Period | Institution | Key Topics |
 |--------|--------|-------------|------------|
-| [DEGREE] | [YEARS] | [INSTITUTION] | [TOPICS] |
+| M.Sc. Information and Communication Technology | Apr 2024 – Mar 2027 (In progress, expected Mar 2027) | FAU Erlangen-Nürnberg, Germany | Computer networks and communication systems; thesis on comparative evaluation of power flow tools (OpenDSS, PyPSA, pandapower) in standalone and Kafka-based co-simulation (DaceDSX) |
+| B.Tech. Electronics and Communication Engineering | 2016 – 2020 | KIET Group of Institutions, India | CGPA 7.69/10 |
 
 ## Professional Experience
 
-### [JOB_TITLE] - [COMPANY] ([START] - [END])
-[LOCATION]
-- [RESPONSIBILITY_OR_ACHIEVEMENT_1]
-- [RESPONSIBILITY_OR_ACHIEVEMENT_2]
-- [RESPONSIBILITY_OR_ACHIEVEMENT_3]
+### Working Student – AI Platform Engineer - Siemens Healthineers (Aug 2026 - Jan 2027)
+Erlangen, Germany
+- Develop, test and maintain Python services and REST API integrations connecting LLM features to an enterprise AI platform
+- Deploy and monitor containerized AI workloads using Docker and CI/CD pipelines; debug and resolve production issues
+- Evaluate and validate LLM outputs for accuracy and reliability in close collaboration with senior engineers
 
-<!-- Add more roles as needed -->
+### Working Student – Data Engineering / PLM - Siemens Healthineers (Jan 2026 - Jul 2026)
+Erlangen, Germany
+- Built Python and SQL data pipelines for data cleaning, preprocessing and feature engineering, producing ML-ready datasets
+- Automated cross-team business workflows with Power Automate and Power Apps, reducing manual operational effort
+- Cleaned, transformed and validated datasets; managed shared data assets in SharePoint for cross-team use
+
+### Working Student Intern – Data Analyst - Siemens Healthineers (Sep 2025 - Dec 2025)
+Forchheim, Germany
+- Developed Python and SQL pipelines to classify microcontroller test results and trace failures to root causes
+- Applied machine learning (clustering, anomaly detection) to debug sporadic test issues
+- Created dashboards tracking failure trends and KPIs to support engineering decisions; contributed to Python test automation
+
+### AI Engineer - Tata Consultancy Services (Apr 2022 - Apr 2024)
+Noida, India
+- Designed production RAG pipelines combining LLMs, vector databases, custom embeddings and optimized similarity search for enterprise knowledge retrieval
+- Built multi-step LangChain agents that use prompt engineering to plan tasks and orchestrate external APIs and tools
+- Integrated Generative AI features into customer-facing applications, improving search relevance
+- Benchmarked and optimized LLMs for accuracy, efficiency and compliance; deployed solutions on AWS and Microsoft Azure
+- Worked with project leads to translate client business requirements into technical designs and working AI solutions
+
+### ML Engineer - Tata Consultancy Services (Nov 2020 - Feb 2022)
+Noida, India
+- Developed predictive machine learning models in Python with NumPy and Pandas; prototyped models in PyTorch and TensorFlow
+- Built Python test automation frameworks and deployed ML workloads on Google Cloud Platform (GCP)
 
 ## Independent Projects
-<!-- Projects outside of employment: freelance, open source, personal -->
-- **[PROJECT_NAME]**: [DESCRIPTION]
+
+- **Autonomous Research Assistant**: LangChain/AutoGPT multi-agent system automating literature review, summarization and report generation, reducing manual effort by 50%. Stack: Python, LangChain, AutoGPT, LLMs.
+- **AI-Powered Customer Support Agent**: Agentic AI application integrated with CRM and ticketing systems through REST APIs to handle customer queries autonomously, reducing support resolution time by 40%. Stack: Python, LLMs, AI agents, REST APIs.
+- **M.Sc. Thesis — Power Flow Co-Simulation (Jan 2027)**: "Comparative Evaluation of OpenDSS, PyPSA and pandapower on the IEEE 9-Bus Network: Standalone and DaceDSX Co-Simulation." Benchmarked three open-source power flow solvers standalone and in a Kafka-based distributed co-simulation framework (DaceDSX). Reproduced bus voltages, network losses and battery state of charge exactly across all modes; documented timing-alignment requirements and execution-time trade-offs. Stack: Python, OpenDSS, PyPSA, pandapower, Kafka, Avro, DaceDSX.
+- **Slim Speaker Systems Study (AudioLabs / FAU, 2026)**: Investigated sound radiation characteristics of slim speaker enclosures. Reproduced a 2400–2700 Hz frequency-response dip experimentally (anechoic chamber, Siemens SCADAS Mobile) and explained it via FE simulation (COMSOL Multiphysics) as quarter-wave destructive interference. Evaluated absorber, slit, and membrane-based enclosure modifications. Stack: COMSOL Multiphysics, Siemens Testlab, 3D-printed PLA enclosures.
 
 ## Technical Skills
 
-### Programming & ML
-- **[LANGUAGE]** ([PROFICIENCY]): [FRAMEWORKS_AND_LIBRARIES]
-- [OTHER_SKILLS]
+### Programming & Core Tools
+- **Python** (primary): NumPy, Pandas, Scikit-learn, data pipelines, ETL/ELT, test automation
+- **SQL**: relational databases, data cleaning, analytics queries
+- Linux, Git, Agile
 
-### Domain Expertise
-- [DOMAIN_1]
-- [DOMAIN_2]
+### Generative AI & LLMs
+- LLMs, Retrieval-Augmented Generation (RAG), Prompt Engineering, Custom Embeddings
+- LangChain, AutoGPT, Multi-Agent Systems, Tool Calling, AI Agents
+- Vector Databases (Pinecone), Similarity Search, LLM Evaluation, Output Validation
 
-### Software & Tools
-- [TOOL_LIST]
+### ML Frameworks
+- PyTorch, TensorFlow (prototyping and production), Scikit-learn
+- Feature Engineering, Clustering, Anomaly Detection, Predictive Modeling, Deep Learning
+
+### Deployment & Cloud
+- Docker, CI/CD, REST APIs, API Integration
+- AWS, Microsoft Azure, Google Cloud Platform (GCP)
+- Power Automate, Power Apps
+
+### AI-Assisted Development
+- GitHub Copilot, Claude Code, ChatGPT
+
+### Domain / Research
+- Enterprise AI platform engineering
+- Power flow simulation and co-simulation (OpenDSS, PyPSA, pandapower, DaceDSX / Kafka)
+- Acoustic FE simulation (COMSOL Multiphysics)
+
+## Certifications
+- **Machine Learning Using Python** — completed (exact date not on CV)
+- **Trust and Security with Google Cloud** — completed (exact date not on CV)
 
 ## Publications
-<!-- List peer-reviewed publications, if any -->
-1. [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL]. [DOI_LINK]
+No peer-reviewed publications. M.Sc. thesis (Jan 2027) is the primary research output.
 
 ## Awards
-- [AWARD] - [EVENT] ([YEAR])
+No awards listed in source documents.
 
 ## References
-- [NAME], [TITLE], [COMPANY] ([EMAIL], [PHONE])
-
 More references available upon request.

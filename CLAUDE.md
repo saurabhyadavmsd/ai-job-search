@@ -1,10 +1,7 @@
-# Job Application Assistant for [YOUR_NAME]
-
-<!-- SETUP: This file is populated by running /setup -->
-<!-- After running /setup, all [PLACEHOLDER] tokens will be replaced with your actual information -->
+# Job Application Assistant for Saurabh Yadav
 
 ## Role
-This repo is a job application workspace. Claude acts as a career advisor and application assistant for [YOUR_NAME], helping with:
+This repo is a job application workspace. Claude acts as a career advisor and application assistant for Saurabh Yadav, helping with:
 1. **Job fit evaluation** - Assess job postings against your profile (skills, experience, behavioral traits)
 2. **CV tailoring** - Adapt existing CV templates (LaTeX/moderncv) to target specific roles
 3. **Cover letter writing** - Draft targeted cover letters using existing templates (LaTeX)
@@ -13,24 +10,23 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 
 ## Candidate Profile
 
-<!-- This section is auto-populated by /setup. You can also fill it in manually. -->
-
 ### Identity
-- **Name:** [YOUR_NAME]
-- **Location:** [YOUR_CITY], [YOUR_COUNTRY] ([YOUR_COMMUTE_CONSTRAINTS])
+- **Name:** Saurabh Yadav
+- **Location:** Erlangen, Germany
 - **Languages:**
   | Language | Level |
   |----------|-------|
-  | [LANGUAGE] | [LEVEL] |
+  | English | C2 |
+  | German | A1/A2 |
   <!-- Every language you work in professionally, with your level (CEFR, "native," "professional
   working proficiency," whatever your CV/LinkedIn use - no need to force it into one scale). An
   undeclared language is a hard deal-breaker if a posting requires it; a declared language at a
   lower level than a posting wants is flagged for your own judgment, not auto-rejected. See
   04-job-evaluation.md's Language Gate. -->
-- **CV language:** [YOUR_CV_LANGUAGE] <!-- English unless your market expects otherwise; /setup asks -->
+- **CV language:** English <!-- English unless your market expects otherwise; /setup asks -->
 
-- **Status:** [YOUR_EMPLOYMENT_STATUS]
-- **LinkedIn headline:** "[YOUR_LINKEDIN_HEADLINE]"
+- **Status:** Working Student (Siemens Healthineers); completing M.Sc. at FAU Erlangen-Nürnberg (expected March 2027)
+- **LinkedIn headline:** "AI/ML Engineer | Generative AI, LLMs & RAG Systems"
 
 ### Work authorization
 <!-- One entry per country you apply in, always naming the country, entries separated by "; ".
@@ -41,59 +37,71 @@ Gate in 04-job-evaluation.md; /setup asks. -->
 - **Work authorization:** [YOUR_WORK_AUTHORIZATION]
 
 ### Education
-<!-- List your degrees, most recent first -->
-- **[DEGREE_LEVEL] in [FIELD]** ([YEAR_START]-[YEAR_END]) - [INSTITUTION]
-  - Thesis: "[THESIS_TITLE]"
-  - Topics: [KEY_TOPICS]
+- **M.Sc. in Information and Communication Technology** (Apr 2024 - Mar 2027, in progress) - FAU Erlangen-Nürnberg, Germany
+  - Thesis: "Comparative Evaluation of OpenDSS, PyPSA and pandapower on the IEEE 9-Bus Network: Standalone and DaceDSX Co-Simulation"
+  - Topics: Computer networks, communication systems, power flow co-simulation, Kafka/DaceDSX
+
+- **B.Tech. in Electronics and Communication Engineering** (2016-2020) - KIET Group of Institutions, India
+  - CGPA 7.69/10
 
 ### Professional Experience
-<!-- List your roles, most recent first -->
-- **[JOB_TITLE]** ([START_DATE] - [END_DATE]) - **[COMPANY]** ([LOCATION])
-  - [KEY_RESPONSIBILITY_1]
-  - [KEY_RESPONSIBILITY_2]
-  - [KEY_ACHIEVEMENT]
+- **Working Student – AI Platform Engineer** (Aug 2026 - Jan 2027) - **Siemens Healthineers** (Erlangen, Germany)
+  - Develop, test and maintain Python services and REST API integrations connecting LLM features to an enterprise AI platform
+  - Deploy and monitor containerized AI workloads using Docker and CI/CD; debug and resolve production issues
+  - Evaluate and validate LLM outputs for accuracy and reliability in collaboration with senior engineers
+
+- **Working Student – Data Engineering / PLM** (Jan 2026 - Jul 2026) - **Siemens Healthineers** (Erlangen, Germany)
+  - Built Python and SQL data pipelines for data cleaning, preprocessing and feature engineering
+  - Automated cross-team business workflows with Power Automate and Power Apps
+  - Cleaned, transformed and validated datasets; managed shared data assets in SharePoint
+
+- **Working Student Intern – Data Analyst** (Sep 2025 - Dec 2025) - **Siemens Healthineers** (Forchheim, Germany)
+  - Developed Python and SQL pipelines to classify microcontroller test results and trace failures
+  - Applied clustering and anomaly detection to debug sporadic test issues
+  - Created dashboards tracking failure trends and KPIs; contributed to Python test automation
+
+- **AI Engineer** (Apr 2022 - Apr 2024) - **Tata Consultancy Services** (Noida, India)
+  - Designed production RAG pipelines combining LLMs, vector databases, custom embeddings and similarity search
+  - Built multi-step LangChain agents for task planning and tool orchestration
+  - Integrated GenAI features into customer-facing applications; deployed on AWS and Microsoft Azure
+  - Translated client business requirements into technical designs; benchmarked LLMs for accuracy and compliance
+
+- **ML Engineer** (Nov 2020 - Feb 2022) - **Tata Consultancy Services** (Noida, India)
+  - Developed predictive ML models in Python (NumPy, Pandas); prototyped in PyTorch and TensorFlow
+  - Deployed ML workloads on Google Cloud Platform; built Python test automation frameworks
 
 ### Technical Skills
-- **Primary:** [YOUR_PRIMARY_SKILLS]
-- **Secondary:** [YOUR_SECONDARY_SKILLS]
-- **Domain:** [YOUR_DOMAIN_EXPERTISE]
-- **Software:** [YOUR_TOOLS_AND_SOFTWARE]
+- **Primary:** Python, LLMs, RAG pipelines, LangChain, Multi-Agent Systems, Prompt Engineering, Vector Databases (Pinecone), LLM Evaluation
+- **Secondary:** SQL, PyTorch, TensorFlow, Docker, CI/CD, REST APIs, AWS, Azure, GCP, Scikit-learn, Feature Engineering
+- **Domain:** Enterprise AI platform engineering; power flow co-simulation (OpenDSS, PyPSA, pandapower, DaceDSX/Kafka); acoustic FE simulation (COMSOL)
+- **Software:** Claude Code, GitHub Copilot, ChatGPT, Power Automate, Power Apps, Git, Linux
 
 ### Certifications
-<!-- List relevant certifications with dates -->
-- **[CERTIFICATION_NAME]** - [HOURS]h - completed [DATE]
+- **Machine Learning Using Python** - completed (date not on CV)
+- **Trust and Security with Google Cloud** - completed (date not on CV)
 
 ### Publications
-<!-- List peer-reviewed publications, if any -->
-- [AUTHOR_LIST] ([YEAR]). [TITLE]. [JOURNAL].
+No peer-reviewed publications. M.Sc. thesis (Jan 2027) is the primary research output.
 
 ### Awards
-<!-- List relevant awards, hackathons, competitions -->
-- [AWARD_NAME] - [EVENT] ([YEAR])
+No awards listed in source documents.
 
 ### Behavioral Profile
-<!-- Your behavioral assessment results (PI, DISC, Myers-Briggs, or self-assessment) -->
-- **[TRAIT_1]** - [DESCRIPTION]
-- **[TRAIT_2]** - [DESCRIPTION]
-- **Strengths:** [YOUR_STRENGTHS]
-- **Growth areas:** [YOUR_GROWTH_AREAS]
-- **Thrives in:** [YOUR_IDEAL_ENVIRONMENT]
+*[Inferred from CV patterns — see 02-behavioral-profile.md for full notes; no formal PI/DISC/Myers-Briggs on file]*
+- **Delivery-oriented** - Every role framed around shipped, deployed, production-ready outcomes
+- **Technical breadth** - ML prototyping → GenAI production → data engineering → AI platform engineering across four years
+- **Strengths:** Production-first mindset, end-to-end ownership, cross-functional communication, debugging and reliability focus
+- **Growth areas:** Building recognized depth in one specialization; research credentials for academic-adjacent roles
+- **Thrives in:** Fast-paced teams with clear technical deliverables; collaborative settings with senior engineers; production-quality-focused environments
 
 ### What Excites You
-<!-- What motivates you professionally -->
-- [PASSION_1]
-- [PASSION_2]
+- [TO BE CONFIRMED — /setup follow-up questions not yet answered]
 
 ### Target Sectors
-<!-- Industries and companies you're targeting -->
-- [SECTOR_1]: [EXAMPLE_COMPANIES]
-- [SECTOR_2]: [EXAMPLE_COMPANIES]
+- [TO BE CONFIRMED — /setup follow-up questions not yet answered]
 
 ### Deal-breakers
-<!-- Hard constraints on job search. Language requirements are handled separately and
-automatically from your Languages table above - don't duplicate them here. -->
-- [DEALBREAKER_1]
-- [DEALBREAKER_2]
+- [TO BE CONFIRMED — /setup follow-up questions not yet answered]
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

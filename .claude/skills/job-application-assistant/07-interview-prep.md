@@ -39,6 +39,50 @@ Keep answers to 1-2 minutes. Be specific. End with what you learned or would do 
 
 <!-- Add more STAR examples as needed. Aim for 4-6 covering different competencies. -->
 
+## STAR Candidates (Complete Manually)
+
+<!-- These stubs were seeded by /setup Path A from CV bullet evidence. Fill in the S/T/A/R fields in your own words before interview prep. -->
+
+### RAG Pipeline for Enterprise Knowledge Retrieval (GenAI / technical design)
+**Source:** CV — AI Engineer, Tata Consultancy Services (Apr 2022 - Apr 2024)
+**What happened:** Designed and shipped production RAG pipelines combining LLMs, vector databases, custom embeddings, and similarity search for enterprise knowledge retrieval.
+**Why it matters:** Interview questions about GenAI system design, production AI, taking ownership of a technical project end-to-end, impact on users.
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### LangChain Multi-Agent System (agent architecture / problem decomposition)
+**Source:** CV — AI Engineer, Tata Consultancy Services (Apr 2022 - Apr 2024)
+**What happened:** Built multi-step LangChain agents using prompt engineering to plan tasks and orchestrate external APIs and tools.
+**Why it matters:** Interview questions about LLM agent design, handling complex workflows, debugging non-deterministic systems, lessons learned.
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### Autonomous Research Assistant — 50% effort reduction (independent project / measurable impact)
+**Source:** CV — Selected Projects
+**What happened:** Built a LangChain/AutoGPT multi-agent system that automated literature review, summarization, and report generation, reducing manual effort by 50%.
+**Why it matters:** Interview questions about initiative, side projects, agentic AI, quantified outcomes, working without tight supervision.
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
+### AI Customer Support Agent — 40% resolution time reduction (customer-facing AI / business impact)
+**Source:** CV — Selected Projects
+**What happened:** Built an AI agent integrated with CRM and ticketing APIs to handle customer queries autonomously, cutting support resolution time by 40%.
+**Why it matters:** Interview questions about production AI, customer impact, API integration, measuring AI effectiveness, cross-functional collaboration.
+**S/T/A/R stub:**
+- Situation:
+- Task:
+- Action:
+- Result:
+
 ## Common Tough Questions
 
 ### "Why did you leave [previous company]?"

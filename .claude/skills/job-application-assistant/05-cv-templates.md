@@ -93,7 +93,7 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Saurabh Yadav - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -103,16 +103,14 @@ A compile that stops on ``! LaTeX Error: File `<file>' not found`` (a `.sty` or 
 \usepackage{import}
 
 % Personal data
-\name{[FIRST_NAME]}{[LAST_NAME]}
-% If you have no address to list, DELETE this whole line. \address{}{}{} fails
-% with "There's no line here to end" on every moderncv version.
-\address{[YOUR_ADDRESS]}{}{}
-\phone[mobile]{[YOUR_PHONE]}
-\email{[YOUR_EMAIL]}
+\name{Saurabh}{Yadav}
+\address{Erlangen, Germany}{}{}
+\phone[mobile]{+49 15566081940}
+\email{saurabhyadav790647@gmail.com}
 % Print the URLs as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
 % One URL per row: moderncv cannot wrap inside an \extrainfo item, so two real-length URLs on one line overflow the page.
-% No GitHub (or LinkedIn) profile? Delete its row and the \\ between the two rows.
-\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{[YOUR_LINKEDIN_URL]}{\nolinkurl{[YOUR_LINKEDIN_URL]}}\\\href{[YOUR_GITHUB_URL]}{\nolinkurl{[YOUR_GITHUB_URL]}}\end{tabular}}
+% No GitHub profile listed — only LinkedIn. Add a second \\ row if a GitHub is confirmed later.
+\extrainfo{\urlstyle{same}\href{https://linkedin.com/in/saurabh-yadav-014b091b8}{\nolinkurl{linkedin.com/in/saurabh-yadav-014b091b8}}}
 
 \begin{document}
 \makecvtitle
@@ -174,11 +172,14 @@ When the role sits outside your home domain, **lead with the domain-transfer arg
 **Create 2-3 profile statement templates for your main role types:**
 
 <!-- SETUP: These are populated based on your background -->
-**For [YOUR_PRIMARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_1]
+**For GenAI / LLM Engineer roles:**
+> AI Engineer with 3.5+ years building production Generative AI systems at Tata Consultancy Services and enterprise AI platforms at Siemens Healthineers. Designed RAG pipelines (LLMs, vector databases, custom embeddings) and multi-step LangChain agents deployed on AWS and Azure; now deploying and monitoring LLM workloads and REST API integrations on an enterprise AI platform. Comfortable taking features from requirements to production in fast-paced teams. Currently completing an M.Sc. in ICT at FAU Erlangen-Nürnberg (expected March 2027).
 
-**For [YOUR_SECONDARY_ROLE_TYPE] roles:**
-> [YOUR_PROFILE_STATEMENT_TEMPLATE_2]
+**For AI Platform / Data Engineering roles:**
+> AI/Data Engineer combining 3.5 years building ML and GenAI systems at TCS with ongoing enterprise platform work at Siemens Healthineers. Builds Python and SQL pipelines for ML-ready data, develops and deploys containerized AI workloads with Docker and CI/CD, and integrates LLM features via REST APIs. Strong in Python back-end development, data quality, and production debugging across AWS, Azure and GCP. Currently completing an M.Sc. in ICT at FAU Erlangen-Nürnberg (expected March 2027).
+
+**For Energy sector AI / domain-transfer roles:**
+> AI Engineer with production GenAI experience (RAG pipelines, LangChain agents, LLM evaluation) and an M.Sc. thesis benchmarking power flow tools and co-simulation frameworks (OpenDSS, PyPSA, pandapower, Kafka-based DaceDSX). Built and deployed LLM systems at TCS and AI platform services at Siemens Healthineers. Bridges AI engineering and energy systems — a combination relevant to digital grid, smart energy, and AI-for-utilities initiatives.
 
 Statements labeled *[Used for: <company>_<role>]* were extracted from archived application drafts by `/setup` Path A. They are **phrasing references, never fact sources**: when drafting from one, every factual claim still comes from `01-candidate-profile.md` - a past tailored draft does not vouch for its own accuracy.
 

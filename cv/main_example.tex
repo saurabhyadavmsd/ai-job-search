@@ -1,8 +1,7 @@
-%% Example CV - [YOUR_NAME]
+%% Master CV — Saurabh Yadav
 %% Comprehensive overview of all competencies, experience, and achievements.
 %% Use as a master reference when tailoring role-specific CVs.
 %%
-%% SETUP: Run /setup to populate this with your actual information.
 %% Compile with: lualatex main_example.tex
 %% (pdflatex often fails on modern MiKTeX with fontawesome5 font-expansion errors.)
 
@@ -67,7 +66,7 @@
     linkcolor=blue,
     filecolor=magenta,
     urlcolor=blue,
-    pdftitle={[YOUR_NAME] - CV},
+    pdftitle={Saurabh Yadav - CV},
     % Keep pdfpagemode=UseNone: this block runs after moderncv's own
     % \AtEndPreamble (moderncv.cls sets pdfpagemode there), so a FullScreen
     % value here would win and open every CV in fullscreen presentation mode.
@@ -77,16 +76,14 @@
 \usepackage{import}
 
 % personal data
-\name{[First]}{[Last]}
-% If you have no address to list, DELETE this whole line. \address{}{}{} fails
-% with "There's no line here to end" on every moderncv version.
-\address{[Your Address, City, Country]}{}{}
-\phone[mobile]{[+XX XXXXXXXXXX]}
-\email{[your.email@example.com]}
+\name{Saurabh}{Yadav}
+\address{Erlangen, Germany}{}{}
+\phone[mobile]{+49 15566081940}
+\email{saurabhyadav790647@gmail.com}
 % Print the URLs as visible text: a hyperlink's target URL is not in the PDF text layer, so an ATS sees only the link text.
 % One URL per row: moderncv cannot wrap inside an \extrainfo item, so two real-length URLs on one line overflow the page.
-% No GitHub (or LinkedIn) profile? Delete its row and the \\ between the two rows.
-\extrainfo{\urlstyle{same}\begin{tabular}[t]{@{}c@{}}\href{[https://linkedin.com/in/your-profile]}{\nolinkurl{[https://linkedin.com/in/your-profile]}}\\\href{[https://github.com/your-username]}{\nolinkurl{[https://github.com/your-username]}}\end{tabular}}
+% No GitHub profile — only LinkedIn listed here.
+\extrainfo{\urlstyle{same}\href{https://linkedin.com/in/saurabh-yadav-014b091b8}{\nolinkurl{linkedin.com/in/saurabh-yadav-014b091b8}}}
 
 \begin{document}
 
@@ -97,7 +94,7 @@
 % ============================================================
 
 \vspace{6pt}
-\small{[Write a 3-5 line profile statement tailored to the role you're applying for. Focus on what makes you uniquely qualified. Example: "Data scientist with a PhD in [field] and X years of industry experience. Combines deep domain expertise in [domain] with strong applied machine learning and Python development skills. Experienced in developing end-to-end ML pipelines, from data ingestion to stakeholder-facing dashboards."]}
+\small{AI/ML Engineer with 3.5+ years building production Generative AI systems at Tata Consultancy Services and enterprise AI platforms at Siemens Healthineers. Designed RAG pipelines (LLMs, vector databases, custom embeddings) and multi-step LangChain agents deployed on AWS and Azure; now deploying and monitoring LLM workloads and REST API integrations on an enterprise AI platform. Comfortable taking features from requirements to production in fast-paced teams. Currently completing an M.Sc.\ in ICT at FAU Erlangen-N\"{u}rnberg (expected March 2027).}
 
 % ============================================================
 %     CORE COMPETENCIES
@@ -107,15 +104,15 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item \textbf{[Skill Category 1]}: [Specific skills, frameworks, tools. Be concrete.]
+\item \textbf{Generative AI \& LLMs}: LLMs, Retrieval-Augmented Generation (RAG), Prompt Engineering, Custom Embeddings, LangChain, AutoGPT, Multi-Agent Systems, Tool Calling, Vector Databases (Pinecone), Similarity Search, LLM Evaluation
 
-\item \textbf{[Skill Category 2]}: [Specific skills, frameworks, tools.]
+\item \textbf{ML Engineering}: PyTorch, TensorFlow, Scikit-learn, Feature Engineering, Clustering, Anomaly Detection, Predictive Modeling, Deep Learning, NumPy, Pandas
 
-\item \textbf{[Skill Category 3]}: [Specific skills, frameworks, tools.]
+\item \textbf{Deployment \& Cloud}: Docker, CI/CD, REST API Integration, AWS, Microsoft Azure, Google Cloud Platform (GCP), Production Monitoring
 
-\item \textbf{[Skill Category 4]}: [Domain expertise, methods, approaches.]
+\item \textbf{Data Engineering}: Python data pipelines, ETL/ELT, SQL, Data Cleaning \& Transformation, Power Automate, Power Apps
 
-\item \textbf{[Skill Category 5]}: [Tools, platforms, software.]
+\item \textbf{AI-Assisted Development}: Claude Code, GitHub Copilot, ChatGPT; Git, Linux, Agile
 
 \end{itemize}
 
@@ -127,33 +124,65 @@
 \vspace{3pt}
 \begin{itemize}
 
-% --- Most Recent Role ---
-\item{\cventry{[YYYY-Present]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{Aug 2026 - Jan 2027}{Working Student -- AI Platform Engineer}{Siemens Healthineers}{Erlangen, Germany}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1 - be specific, use numbers where possible]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
-    \item {[Achievement or responsibility 4]}
+    \item {Develop, test and maintain Python services and REST API integrations connecting LLM features to an enterprise AI platform}
+    \item {Deploy and monitor containerized AI workloads using Docker and CI/CD pipelines; debug and resolve production issues}
+    \item {Evaluate and validate LLM outputs for accuracy and reliability in close collaboration with senior engineers}
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Previous Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{Jan 2026 - Jul 2026}{Working Student -- Data Engineering / PLM}{Siemens Healthineers}{Erlangen, Germany}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
-    \item {[Achievement or responsibility 3]}
+    \item {Built Python and SQL data pipelines for data cleaning, preprocessing and feature engineering, producing ML-ready datasets}
+    \item {Automated cross-team business workflows with Power Automate and Power Apps, reducing manual operational effort}
+    \item {Cleaned, transformed and validated datasets; managed shared data assets in SharePoint for cross-team use}
 \end{itemize}}}
 
 \vspace{3pt}
 
-% --- Earlier Role ---
-\item{\cventry{[YYYY-YYYY]}{[Job Title]}{[Company]}{[City, Country]}{}{\vspace{1pt}
+\item{\cventry{Sep 2025 - Dec 2025}{Working Student Intern -- Data Analyst}{Siemens Healthineers}{Forchheim, Germany}{}{\vspace{1pt}
 \begin{itemize}
-    \item {[Achievement or responsibility 1]}
-    \item {[Achievement or responsibility 2]}
+    \item {Developed Python and SQL pipelines to classify microcontroller test results and trace failures to root causes}
+    \item {Applied clustering and anomaly detection to debug sporadic test issues; supported Python test automation}
+    \item {Created dashboards tracking failure trends and KPIs to support engineering decisions}
 \end{itemize}}}
+
+\vspace{3pt}
+
+\item{\cventry{Apr 2022 - Apr 2024}{AI Engineer}{Tata Consultancy Services}{Noida, India}{}{\vspace{1pt}
+\begin{itemize}
+    \item {Designed production RAG pipelines combining LLMs, vector databases, custom embeddings and optimized similarity search for enterprise knowledge retrieval}
+    \item {Built multi-step LangChain agents using prompt engineering to plan tasks and orchestrate external APIs and tools}
+    \item {Integrated Generative AI features into customer-facing applications, improving search relevance}
+    \item {Benchmarked and optimized LLMs for accuracy, efficiency and compliance; deployed solutions on AWS and Microsoft Azure}
+    \item {Translated client business requirements into technical designs and working AI solutions}
+\end{itemize}}}
+
+\vspace{3pt}
+
+\item{\cventry{Nov 2020 - Feb 2022}{ML Engineer}{Tata Consultancy Services}{Noida, India}{}{\vspace{1pt}
+\begin{itemize}
+    \item {Developed predictive machine learning models in Python (NumPy, Pandas); prototyped in PyTorch and TensorFlow}
+    \item {Deployed ML workloads on Google Cloud Platform; built Python test automation frameworks}
+\end{itemize}}}
+
+\end{itemize}
+
+% ============================================================
+%     SELECTED PROJECTS
+% ============================================================
+
+\section{Selected Projects}
+\vspace{1pt}
+\begin{itemize}
+
+\item {{\bfseries Autonomous Research Assistant}: LangChain/AutoGPT multi-agent system automating literature review, summarization and report generation, reducing manual effort by 50\%. Stack: Python, LangChain, AutoGPT, LLMs.}
+
+\item {{\bfseries AI-Powered Customer Support Agent}: Agentic AI application integrated with CRM and ticketing systems through REST APIs to handle customer queries autonomously, reducing support resolution time by 40\%. Stack: Python, LLMs, AI agents, REST APIs.}
+
+\item {{\bfseries M.Sc.\ Thesis --- Power Flow Co-Simulation} (Jan 2027): Comparative evaluation of OpenDSS, PyPSA and pandapower on the IEEE 9-Bus Network in standalone and Kafka-based co-simulation (DaceDSX). Reproduced bus voltages, network losses and battery state of charge exactly across modes. Stack: Python, OpenDSS, PyPSA, pandapower, Kafka, DaceDSX.}
 
 \end{itemize}
 
@@ -165,16 +194,27 @@
 \vspace{1pt}
 \begin{itemize}
 
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-Thesis: ``[Thesis Title].'' [Brief description of research focus.]
+\item{\cventry{Apr 2024 - Mar 2027}{M.Sc.\ Information and Communication Technology}{FAU Erlangen-N\"{u}rnberg}{Germany}{}{\vspace{1pt}
+In progress, expected March 2027. Thesis: ``Comparative Evaluation of OpenDSS, PyPSA and pandapower on the IEEE 9-Bus Network: Standalone and DaceDSX Co-Simulation.''
 }}
 
 \vspace{3pt}
 
-\item{\cventry{[YYYY-YYYY]}{[Degree] in [Field]}{[Institution]}{[City, Country]}{}{\vspace{1pt}
-[Brief description or key topics.]
+\item{\cventry{2016 - 2020}{B.Tech.\ Electronics and Communication Engineering}{KIET Group of Institutions}{India}{}{\vspace{1pt}
+CGPA 7.69/10
 }}
 
+\end{itemize}
+
+% ============================================================
+%     CERTIFICATIONS
+% ============================================================
+
+\section{Certifications}
+\vspace{1pt}
+\begin{itemize}
+\item {Machine Learning Using Python}
+\item {Trust and Security with Google Cloud}
 \end{itemize}
 
 % ============================================================
@@ -184,27 +224,7 @@ Thesis: ``[Thesis Title].'' [Brief description of research focus.]
 \section{Languages}
 \vspace{1pt}
 \begin{itemize}
-\item {[Language 1] (native), [Language 2] (fluent), [Language 3] (intermediate).}
-\end{itemize}
-
-% ============================================================
-%     PUBLICATIONS (optional)
-% ============================================================
-
-\section{Publications}
-\vspace{1pt}
-\begin{itemize}
-\item {[Author(s)] ([Year]). [Title]. [Journal/Conference]. \href{[DOI_URL]}{DOI link}}
-\end{itemize}
-
-% ============================================================
-%     HONORS AND AWARDS (optional)
-% ============================================================
-
-\section{Honors and Awards}
-\vspace{1pt}
-\begin{itemize}
-\item{\textbf{[Award Name]} -- [Event/Organization] ([Year]).}
+\item {English (C2), German (A1/A2).}
 \end{itemize}
 
 % ============================================================
