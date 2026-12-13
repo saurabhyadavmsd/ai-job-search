@@ -1,129 +1,226 @@
 # Search Queries for Job Scraper
 
-<!-- SETUP: Customize these queries based on your skills, target roles, and location -->
+<!-- Populated by /setup Path A — reflects Saurabh Yadav's target roles and geographic scope. -->
 
 ## Installed portal CLIs (primary for `/scrape`)
 
-`/scrape` discovers every portal skill under `.agents/skills/*/SKILL.md` and runs its CLI first. None ship with AI Job Search: copy the ones for your market from [community-portals](https://github.com/ai-job-search-dev/community-portals) (e.g. `linkedin-search`, `freehire-search` under `portals/global/`), or build one with `/add-portal`. You do **not** need a matching `site:` line below for those CLIs to run.
+Four portal CLIs are installed:
+- **arbeitsagentur-search** — Bundesagentur für Arbeit (Germany); broad formal German postings
+- **arbeitnow-search** — arbeitnow.com (Germany); English-language tech roles, expat-friendly
+- **freehire-search** — freehire.me (global); startup and scale-up roles, strong on remote
+- **linkedin-search** — LinkedIn Jobs (global); broadest coverage; use with rate discipline
 
-The `site:` query templates in this file are the **WebSearch fallback** — for portals without a CLI, company career pages, or when a CLI fails.
+The `site:` query templates below are the **WebSearch fallback** — for portals without a CLI, company career pages, or when a CLI fails. Never pass `site:`, `OR`, or quote syntax to a portal CLI.
 
-**Language scope:** write every query category in every language listed in your CLAUDE.md Languages table (typically 1-2, sometimes more). A posting requiring a language you have *not* declared, as a job condition, is excluded before scoring; a posting requiring a *higher level* than you declared in a language you *do* work in is flagged for your own judgment, not excluded — see `04-job-evaluation.md`'s Language Gate, the single source of truth for this rule. Translate each category's keywords rather than machine-translating word-for-word (e.g. "Frontend Developer" -> "Desarrollador Frontend", not a literal word-for-word translation) if you work in more than one language.
+**Language scope:** Queries written in English (C2) and German (A1/A2). Most German tech companies post in English; German queries catch local SMB and public-sector postings. German job titles below are simplified since many are kept in English in the German tech sector.
 
 ## Search Sites
 
-Primary (your market's job boards - scaffold one with `/add-portal`):
-- **[YOUR_JOB_BOARD]** - your market's largest general job board
-- **linkedin.com/jobs** - LinkedIn job listings (filter: [YOUR_COUNTRY] / [YOUR_CITY]); also covered by the community `linkedin-search` CLI once installed
-- **[YOUR_INDUSTRY_JOB_BOARD]** - a niche/industry board for your field (optional)
-- **[YOUR_ADDITIONAL_JOB_BOARD]** - another major board for your market (optional)
+**Germany (primary):**
+- arbeitsagentur-search CLI — bundesagentur.de; all formal German postings
+- arbeitnow-search CLI — arbeitnow.com; English tech roles in Germany
+- linkedin-search CLI — LinkedIn Jobs; location filter: Germany
+- freehire-search CLI — freehire.me; remote and startup roles globally
 
-Secondary (company career pages via Google):
-- Direct Google searches with `site:` filters for known target companies
+**India (WebSearch fallback — no dedicated CLI):**
+- `site:linkedin.com/jobs` with India location
+- `site:naukri.com` with city filter
+- `site:indeed.co.in` for broader coverage
+
+**Global (company career pages):**
+- `site:` searches for target companies: Siemens, SAP, Aleph Alpha, Mistral, TCS, Microsoft India, Google India, Bosch, etc.
 
 ## Query Categories
 
-Queries are grouped by priority. Write **each category in every language from your Languages table** (see Language scope above). Combine each query with your location terms (e.g. your city, region, or metro area) where the site supports it.
+### Priority 1: GenAI / LLM Engineering
 
-Each priority has two kinds of block. **Plain terms** blocks are what the portal CLIs consume: one term per line, one CLI call per term, no `OR`, no `site:` prefix, and no location (the CLI's location flag, or the city in `--query` where that portal's SKILL.md says so, carries it). Quote a multi-word phrase only if the portal's `Query syntax:` line says quoting is honoured. **WebSearch-only** blocks are Google syntax (`site:`, quotes, `OR`) for the fallback path and are never passed to a CLI.
-
-**Organize by function, not job title.** The same underlying work carries different titles across companies and markets (a "Data Scientist" role at one employer may be posted as "Insights Analyst" or "Data Consultant" at another). Name each priority category after the function it covers, and list several plausible job titles as query variants within that category rather than betting an entire priority tier on one exact title string.
-
-### Priority 1: [YOUR_PRIMARY_ROLE_TYPE]
-
-These match your strongest and most desired career direction.
+Core match — primary skill set, most desired direction.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_PRIMARY_JOB_TITLE_1]
-[YOUR_PRIMARY_JOB_TITLE_2]
-[YOUR_KEY_SKILL]
+GenAI Engineer
+LLM Engineer
+AI Engineer
+Generative AI Engineer
+RAG Engineer
+LangChain Engineer
+AI Platform Engineer
+```
+
+#### German variants (portal CLIs — arbeitsagentur-search, arbeitnow-search)
+
+```
+KI Ingenieur
+KI Engineer
+Generative KI
+AI Entwickler
 ```
 
 #### WebSearch-only (`site:` fallback)
 
+**Germany:**
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_PRIMARY_JOB_TITLE_2]" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_KEY_SKILL]" [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_PRIMARY_JOB_TITLE_1]" [YOUR_COUNTRY]
+site:linkedin.com/jobs "GenAI Engineer" Germany
+site:linkedin.com/jobs "LLM Engineer" Germany
+site:linkedin.com/jobs "AI Engineer" Python RAG Germany
+site:linkedin.com/jobs "Generative AI" Engineer Erlangen OR Nuremberg OR Munich OR Berlin OR Frankfurt
+site:arbeitnow.com "AI Engineer" Germany
+site:arbeitsagentur.de "KI Ingenieur" Bayern
 ```
 
-### Priority 2: [YOUR_DOMAIN_EXPERTISE]
+**India:**
+```
+site:linkedin.com/jobs "GenAI Engineer" India
+site:linkedin.com/jobs "LLM Engineer" Bangalore OR Hyderabad OR Pune OR Noida
+site:naukri.com "GenAI Engineer" Python LangChain
+site:naukri.com "AI Engineer" LLM RAG
+site:linkedin.com/jobs "Generative AI Engineer" India
+```
 
-These match your domain expertise.
+### Priority 2: AI Platform / MLOps Engineering
+
+Strong match — aligns with current Siemens Healthineers role.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_DOMAIN_KEYWORD_1]
-[YOUR_DOMAIN_KEYWORD_2]
+AI Platform Engineer
+MLOps Engineer
+ML Platform Engineer
+LLMOps
+AI Infrastructure Engineer
+```
+
+#### German variants (portal CLIs)
+
+```
+KI Plattform
+MLOps Ingenieur
+ML Engineer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
+**Germany:**
 ```
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] OR [YOUR_REGION]
-site:[YOUR_JOB_BOARD] [YOUR_DOMAIN_KEYWORD_2] [YOUR_COUNTRY]
-site:linkedin.com/jobs [YOUR_DOMAIN_KEYWORD_1] [YOUR_CITY] [YOUR_COUNTRY]
+site:linkedin.com/jobs "AI Platform Engineer" Germany
+site:linkedin.com/jobs "MLOps Engineer" Germany Python Docker
+site:linkedin.com/jobs "ML Platform" Engineer Munich OR Berlin OR Frankfurt
+site:arbeitnow.com "MLOps" Germany
 ```
 
-### Priority 3: [YOUR_ADJACENT_ROLE_TYPE]
+**India:**
+```
+site:linkedin.com/jobs "AI Platform Engineer" India
+site:naukri.com "MLOps Engineer" Bangalore OR Hyderabad
+site:linkedin.com/jobs "ML Platform Engineer" India Python
+```
 
-Adjacent roles you could pivot into.
+### Priority 3: ML Engineering / Data Engineering (AI-focused)
+
+Moderate match — adjacent to core skills, good fallback net.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_ADJACENT_TITLE_1]
-[YOUR_ADJACENT_TITLE_2]
+ML Engineer
+Machine Learning Engineer
+Data Engineer Python
+AI Data Engineer
+NLP Engineer
+```
+
+#### German variants (portal CLIs)
+
+```
+Data Engineer
+Machine Learning Ingenieur
+Datenwissenschaftler
+KI Entwickler
 ```
 
 #### WebSearch-only (`site:` fallback)
 
+**Germany:**
 ```
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_1]" [YOUR_KEY_SKILL] [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "[YOUR_ADJACENT_TITLE_2]" [YOUR_KEY_SKILL] [YOUR_CITY]
+site:linkedin.com/jobs "ML Engineer" Python LLM Germany
+site:linkedin.com/jobs "Machine Learning Engineer" Germany
+site:linkedin.com/jobs "Data Engineer" Python AI Germany
+site:arbeitsagentur.de "Data Engineer" Bayern
 ```
 
-### Priority 4: Broader Technical / Consulting
+**India:**
+```
+site:linkedin.com/jobs "ML Engineer" Bangalore OR Hyderabad OR Pune
+site:naukri.com "Machine Learning Engineer" Python LangChain
+site:linkedin.com/jobs "Data Engineer" Python AI India
+```
 
-Wider net for general technical roles.
+### Priority 4: Broader Technical (wider net)
+
+Cast last. Catches postings with non-standard titles.
 
 #### Plain terms (portal CLIs)
 
 ```
-[YOUR_KEY_SKILL] developer
-technical consultant
+Python Engineer AI
+AI Developer
+LLM developer
+RAG developer
 ```
 
 #### WebSearch-only (`site:` fallback)
 
+**Germany:**
 ```
-site:[YOUR_JOB_BOARD] [YOUR_KEY_SKILL] developer [YOUR_CITY]
-site:linkedin.com/jobs "[YOUR_KEY_SKILL] developer" [YOUR_CITY]
-site:[YOUR_JOB_BOARD] "technical consultant" [YOUR_DOMAIN] [YOUR_CITY]
+site:linkedin.com/jobs "Python Engineer" LLM Germany
+site:arbeitnow.com Python LLM Germany
+site:freehire.me AI Engineer remote Germany
+```
+
+**India:**
+```
+site:linkedin.com/jobs "Python Engineer" LLM India
+site:naukri.com Python LLM RAG Bangalore
+site:linkedin.com/jobs "AI Developer" LangChain India
 ```
 
 ## Location Filter
 
-When evaluating results, verify the job location is within reasonable commute distance from your home. Define acceptable areas:
-- [YOUR_CITY] and surrounding areas
-- [ACCEPTABLE_AREA_1]
-- [ACCEPTABLE_AREA_2]
-- [BORDERLINE_AREA] (borderline - ~X min by transit)
-- [TOO_FAR_AREA] (too far)
+**Germany (preferred → acceptable):**
+1. Erlangen, Nuremberg metro (preferred; current residence)
+2. Munich (acceptable, 2h by ICE)
+3. Berlin, Frankfurt, Hamburg (acceptable for right role)
+4. Remote Germany (acceptable)
+
+**India (acceptable for full-time from April 2027):**
+1. Bangalore (preferred)
+2. Pune, Hyderabad (preferred)
+3. Gurgaon / Noida / Delhi NCR (acceptable)
+4. Remote India (acceptable)
+5. Mumbai (acceptable for right role)
+
+Outside Germany and India: not in scope.
+
+## Timing Filter
+
+- **Working-student roles** (starting now through March 2027): up to 20h/week (§16b AufenthG limit during semester); Germany only
+- **Full-time roles** (starting April 2027 or later): Germany and India; employer must provide a job offer for the German work-permit path
+
+Only include jobs posted within the last 14 days unless `/rank` or the user overrides the window.
 
 ## Language Filter
 
-Your working languages and levels are in CLAUDE.md's Languages table. When filtering scraped results, apply `04-job-evaluation.md`'s Language Gate: a posting requiring a language you haven't declared at all is excluded; a posting requiring a higher level than you declared in a language you do work in is not excluded, flag it clearly instead (see `job-scraper/SKILL.md`'s Step 3 "Quick Fit Assessment" for how the flag surfaces in `/scrape` output). Postings simply *written* in a language you don't work in, that don't require it on the job, are fine.
-
-## Date Filter
-
-Only include jobs posted within the last 14 days, matching `/scrape` Step 1b.3: use a supported recency filter or filter the returned publication dates client-side. A future application deadline does not bypass this discovery window; `/rank` handles deadline expiry and urgency separately after discovery. If a posting date cannot be determined, include it but flag as "date unknown".
+Working languages: English (C2), German (A1/A2). Language Gate in `04-job-evaluation.md` applies:
+- Postings requiring fluent German as a job condition → **FLAG** (A1/A2 likely below bar; surface for user judgment, do not auto-exclude)
+- Postings written in German that do not require German on the job → **PASS**
+- Postings requiring a language not in the table → **FAIL** (auto-exclude before scoring)
 
 ## Adapting Queries
 
-If the user specifies a focus area, select queries from the matching category and also generate 2-3 custom queries for that focus. For example:
-- "/scrape [focus_area]" -> relevant category queries + custom focus-specific queries
+- `/scrape GenAI` → Priority 1 only
+- `/scrape Germany` → Priority 1 + 2, Germany location only
+- `/scrape India` → Priority 1–3, India location only
+- `/scrape working student` → Priority 1–2, Germany only, working-student scope (≤20h/week)
+- `/scrape remote` → Priority 1–2, remote filter, both countries

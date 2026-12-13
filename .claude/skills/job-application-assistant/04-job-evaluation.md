@@ -34,7 +34,7 @@ A role that fails this gate is not scored and not drafted. Everything below appl
 
 Some permits limit *hours* or *start date* (a student visa with a term-time cap, a permit that begins on graduation). Check those here, separately from the eligibility question above: they fail for different reasons and need different answers. `/setup` Step 3.4 writes the limits into the line below, replacing its value rather than adding another block, and `/reset profile` restores the placeholder. Each limit names its country, like the Work authorization entries, and applies only to postings in that country, for example `United Kingdom: 20 hours/week in term time until 2027-06`. While the line holds the placeholder, or no limit names the posting's country, skip this check. An `until` date is when that limit ends, not a permit expiry: the limit applies to work before that date and not after it. Permit expiry belongs in the Work authorization entry. Otherwise, before scoring, compare the posting's hours and start date against each limit still in force on the role's start date. A clash fails this gate the same way an eligibility failure does: do not score or draft the role, and report it to the user quoting the conflicting hours or start date from both the posting and the limit.
 
-- **Permit limits:** [YOUR_PERMIT_TIMING_LIMITS]
+- **Permit limits:** Germany: §16b AufenthG student permit; 120 full days or 240 half days per year (≤20h/week during semester, full-time during official breaks); valid until May 2027. Full-time roles must start April 2027 or later and require a job offer to transition via §20 job-seeker permit to a work permit or EU Blue Card.
 
 ## Language Gate — run before scoring
 
@@ -113,19 +113,19 @@ Does this role advance career goals and contain tasks that energize?
 | 0-39 | Dead end or backwards step |
 
 **Career goals:**
-- [YOUR_CAREER_GOAL_1]
-- [YOUR_CAREER_GOAL_2]
-- [YOUR_CAREER_GOAL_3]
+- Build production GenAI/LLM systems at scale; deepen specialization in agentic AI, RAG, and LLM reliability/evaluation
+- Land a full-time AI Engineer role (Germany or India) starting April 2027 after completing the M.Sc.
+- Establish long-term career in Germany (via EU Blue Card) or return to India's major tech hubs
 
 **Motivation filter:** Evaluate not just whether you *can* do the tasks, but whether the tasks will *energize* you. Consider:
-- Tasks that energize: [YOUR_ENERGIZING_TASKS]
-- Tasks that drain: [YOUR_DRAINING_TASKS]
+- Tasks that energize: shipping GenAI/LLM systems to production; designing agentic AI and RAG pipelines; hard engineering problems around LLM reliability, output validation, and monitoring; owning a feature end-to-end
+- Tasks that drain: pure maintenance with no new engineering; indefinite research/prototyping with no production target; roles requiring deep German fluency (current level A1/A2)
 - Non-task factors: leadership style, department culture, company values, degree of autonomy
 
 **Life situation alignment:** Consider personal constraints:
-- **Security**: [YOUR_FINANCIAL_SITUATION_CONTEXT]
-- **Flexibility**: [YOUR_SCHEDULE_CONSTRAINTS]
-- **Professional development**: [YOUR_GROWTH_PRIORITIES]
+- **Security**: Needs a full-time job offer by April 2027 to transition from student permit (§16b, expires May 2027) via §20 job-seeker permit to work permit or EU Blue Card; this is time-sensitive
+- **Flexibility**: Working-student roles (≤20h/week) acceptable through March 2027 alongside M.Sc.; full-time only from April 2027
+- **Professional development**: Deepen GenAI/LLM production specialization; build recognized depth in agentic AI and enterprise LLM systems over the next 2-3 years
 
 ### 6. Salary Benchmark (Optional)
 

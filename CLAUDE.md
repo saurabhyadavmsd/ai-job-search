@@ -34,7 +34,7 @@ This repo is a job application workspace. Claude acts as a career advisor and ap
 Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
 for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
 Gate in 04-job-evaluation.md; /setup asks. -->
-- **Work authorization:** [YOUR_WORK_AUTHORIZATION]
+- **Work authorization:** India: citizen, no sponsorship needed; Germany: §16b AufenthG student permit valid until May 2027, needs employer job offer for work permit; plans §20 job-seeker permit after M.Sc., then EU Blue Card or work permit
 
 ### Education
 - **M.Sc. in Information and Communication Technology** (Apr 2024 - Mar 2027, in progress) - FAU Erlangen-Nürnberg, Germany
@@ -95,13 +95,20 @@ No awards listed in source documents.
 - **Thrives in:** Fast-paced teams with clear technical deliverables; collaborative settings with senior engineers; production-quality-focused environments
 
 ### What Excites You
-- [TO BE CONFIRMED — /setup follow-up questions not yet answered]
+- Building GenAI/LLM systems that go into production and reach real users
+- Agentic AI and RAG system design and engineering
+- Hard engineering problems around LLM reliability, evaluation, and production monitoring
 
 ### Target Sectors
-- [TO BE CONFIRMED — /setup follow-up questions not yet answered]
+- **Tech/software**: AI-native companies, cloud platforms, developer tools
+- **Industrial AI**: Automation, manufacturing AI, robotics
+- **Healthcare tech**: Medical AI, diagnostics, health data platforms
+- **Energy**: Digital grid, smart energy, AI-for-utilities
+- **Consulting with AI focus**: Tech consulting with strong delivery pipeline
+- **India tech hubs**: Global MNC AI labs and top Indian tech companies in Bangalore, Hyderabad, Pune, NCR
 
 ### Deal-breakers
-- [TO BE CONFIRMED — /setup follow-up questions not yet answered]
+- [TO BE CONFIRMED — skipped for now]
 
 ## Repo Structure
 - `cv/` - LaTeX CV variants (moderncv template, banking style)

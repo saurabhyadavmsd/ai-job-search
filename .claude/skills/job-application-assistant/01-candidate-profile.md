@@ -10,9 +10,9 @@ framework_version: 1.2.0
 - **Phone:** +49 15566081940
 - **Email:** saurabhyadav790647@gmail.com
 - **LinkedIn:** https://linkedin.com/in/saurabh-yadav-014b091b8
-- **GitHub:** [YOUR_GITHUB_URL]
 - **Status:** Working Student at Siemens Healthineers; completing M.Sc. at FAU Erlangen-Nürnberg (expected March 2027)
-- **Constraints:** [YOUR_COMMUTE_OR_LOCATION_CONSTRAINTS]
+- **Job search scope:** Germany (Erlangen/Nuremberg preferred; also Munich, Berlin, Frankfurt, remote Germany) + India (Bangalore, Pune, Hyderabad, Gurgaon/Noida, remote India); full-time from April 2027
+- **GitHub:** None
 
 ### Work authorization
 <!-- One entry per country you apply in, always naming the country, entries separated by "; ".
@@ -20,7 +20,7 @@ framework_version: 1.2.0
 Otherwise give your permit and your answer to "Will you now or in the future require visa sponsorship?",
 for example "United Kingdom: Graduate visa until 2027-06, requires sponsorship". Read by the Eligibility
 Gate in 04-job-evaluation.md; /setup asks. -->
-- **Work authorization:** [YOUR_WORK_AUTHORIZATION]
+- **Work authorization:** India: citizen, no sponsorship needed; Germany: §16b AufenthG student permit valid until May 2027, needs employer job offer for work permit; plans §20 job-seeker permit after M.Sc., then EU Blue Card or work permit
 
 ### Languages
 
